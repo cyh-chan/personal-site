@@ -13,16 +13,28 @@
 
 const work = [
   {
-    name: 'Singapore University of Social Sciences, University Research Office',
+    name: 'National University of Singapore',
+    position: 'Research & Teaching Assistant',
+    url: 'https://www.nus.edu.sg/',
+    startDate: '2026-10-01',
+    endDate: '', // Present
+    highlights: [
+      'Conducted global-scale maritime research involving the analysis of fuel consumption, emissions, and related datasets.',
+      'Performed data preprocessing, cross-source validation, and comparative analyses to assess data consistency, reliability, and temporal trends.',
+      'Graded undergraduate assignments for a cohort of over 600 students in Decision Analytics using Spreadsheets and AI.',
+    ],
+  },
+  {
+    name: 'Singapore University of Social Sciences',
     position: 'Research Assistant',
     url: 'https://www.suss.edu.sg/',
     startDate: '2025-10-01',
     endDate: '', // Present
     highlights: [
-      'Conducted methodological research at the intersection of statistical inference, causal learning, and computational statistics, with applications in the social and behavioral sciences.',
-      'Developed statistical modeling frameworks incorporating heterogeneous treatment effects, robust estimation, and complex dependence structures.',
-      'Investigated statistical learning and stochastic modeling methodologies, emphasizing non-stationarity, model specification, and inferential robustness.',
-      'Designed reproducible computational workflows for statistical estimation, numerical experimentation, and empirical validation.',
+      'Conducted methodological research in statistical inference, causal learning, and computational statistics, with applications in social and behavioral sciences.',
+      'Developed statistical modeling approaches addressing heterogeneous treatment effects, robust estimation, and complex dependence structures.',
+      'Investigated statistical learning and stochastic models under non-stationarity and model misspecification, emphasizing inferential validity and robustness.',
+      'Implemented reproducible computational workflows for statistical estimation, numerical simulation, and empirical model validation.',
     ],
   },
   {
@@ -32,8 +44,7 @@ const work = [
     startDate: '2026-01-01',
     endDate: '', // Present
     highlights: [
-      'Facilitated undergraduate instruction in probability theory, statistical inference, asymptotic theory, and classical linear regression.',
-      'Guided mathematical derivations, statistical problem-solving, and regression diagnostics, emphasizing theoretical foundations and model assumptions.',
+      'Tutored undergraduate students across multiple semesters in probability theory, statistical inference, asymptotic theory, and linear regression, emphasizing mathematical reasoning, statistical problem-solving, and model diagnostics.',
     ],
   },
   {
@@ -43,9 +54,9 @@ const work = [
     startDate: '2024-11-01',
     endDate: '2025-08-31',
     highlights: [
-      'Developed an end-to-end non-parametric learning framework for inventory optimization under stochastic demand, uncertain lead times, and non-stationary operating conditions.',
-      'Integrated predictive representation learning with decision optimization, investigating alternatives to conventional Predict-Then-Optimize formulations.',
-      'Implemented explainable AI methodologies and conducted systematic benchmarking to evaluate decision quality, model robustness, and sensitivity to distributional shift.',
+      'Developed an end-to-end nonparametric machine learning framework for inventory optimization under stochastic demand, uncertain lead times, and non-stationary operating conditions.',
+      'Integrated predictive representation learning with downstream decision optimization, exploring alternatives to conventional predict-then-optimize approaches.',
+      'Applied explainable AI techniques and systematic model benchmarking to evaluate decision quality, model robustness, and sensitivity to distributional shift.',
     ],
   },
   {
@@ -55,9 +66,7 @@ const work = [
     startDate: '2023-11-01',
     endDate: '', // Present
     highlights: [
-      'Collaborated with an international engineering team across Germany, the UK, the USA, and Canada on technical prototyping, product development, and design optimization.',
-      'Contributed to cable engineering and mechanical component optimization, balancing mass reduction, structural integrity, and functional performance.',
-      'Coordinated regional technical operations across Southeast Asia, integrating engineering assessments and user feedback into iterative product refinements.',
+      'Collaborated with international engineering teams on product prototyping, mechanical design optimization, and technical development, balancing weight reduction, structural integrity, and functional performance.',
     ],
   },
   {
@@ -67,7 +76,7 @@ const work = [
     startDate: '2021-09-01',
     endDate: '2021-12-31',
     highlights: [
-      'Performed financial data validation, reconciliation, and quality assurance to maintain data integrity across international operations.',
+      'Validated and reconciled financial datasets across international operations, identifying discrepancies and maintaining data accuracy and integrity.',
     ],
   },
   {
@@ -77,7 +86,7 @@ const work = [
     startDate: '2019-08-14',
     endDate: '2021-08-31',
     highlights: [
-      'Oversaw financial operations, budgetary controls, and compliance assessments within government regulatory frameworks.',
+      'Managed financial operations, budgetary controls, and compliance assessments in accordance with government financial regulations.',
     ],
   },
   {
@@ -87,7 +96,7 @@ const work = [
     startDate: '2018-09-01',
     endDate: '2019-05-31',
     highlights: [
-      'Conducted operational analyses and systematic documentation reviews to support process efficiency and regulatory compliance.',
+      'Analyzed operational workflows and reviewed financial documentation to support process efficiency, data accuracy, and regulatory compliance.',
     ],
   },
 ];
